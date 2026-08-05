@@ -1,0 +1,2 @@
+[console_scripts]
+kg-tutor = knowledge_gardener.cli:main
